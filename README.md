@@ -1,33 +1,33 @@
 # Bahodopi Terrain & Hydrology Analysisi (QGIS)
-Proyek ini bertujuan untuk menganalisis kontur topografi, kemiringan lereng, permodelan medan 3D, dan hidrologi wilayah **Kecamatan Bahodopi, Kabupaten Morowali, Sulawesi Tengah** menggunakan software pemetaan **QGIS**.
+This project involves analyzing topographic contours, slope gradients, 3D terrain modeling, and hydrology for the **Bahodopi District, Morowali Regency, Central Sulawesi**, using the mapping software **QGIS**.
 
 ## Peta Hasil Analisis
 ### 1. Contour Map
-Gambaran garis-garis kontur dengan interval 50 meter untuk menggambarkan perbedaan ketinggian permukaan tanah beserta label angka ketinggian, serta kerapatan garis di daerah tersebut.
+A depiction of contour lines with 50-meter intervals to illustrate variations in ground elevation, including elevation labels and the density of the lines in the area.
 ![Contour Map](01_Bahodopi_Contour_Map.jpeg)
 ### 2. Elevation Map
-Klasifikasi ketinggian wilayah dari area pesisir hingga dataran tinggi yang digolongkan berdasarkan perbedaan warna. Untuk daerah dataran rendah hingga pesisir ditunjukkan dengan rwarna biru, sedangkan daerah tinggi berwarna orange hingga kecoklatan.
+The classification of regional elevation—ranging from coastal areas to highlands—is represented through the use of different colors. Low-lying and coastal regions are indicated in blue, while higher-altitude areas are shown in shades ranging from orange to brownish.
 ![Elevatio Map](02_Bahodopi_Elevation_Map.jpeg)
 ### 3. Permodelan Medan 3D (3D Terran View)
-Gambaran tiga dimensi dari kondisi morfologi permukaan tanah.
+A three-dimensional representation of the morphological conditions of the land surface.
 ![3D View Map](03_Bahodopi_3D_view_Map.jpeg)
 ### 4. Slope Map
-Analisis tingkat kecuraman lereng yang dibagi menjadi 5 klasifikasi yang menunjukkan sebagian besar area memiliki kemiringan lereng yang terjal. Area yang berwarna hijau menunjukkan area landai serta orange gelap sangat curam.
+The analysis of slope steepness is divided into five classifications, which indicate that a large portion of the area has steep slopes. Areas colored green represent gentle slopes, while those in dark orange represent very steep slopes.
 ![Slope Map](04_Bahodopi_Slope_Map.jpeg)
 ### 5. River Catchment Map
-Deliniasi batas daerah tangkapan air yang menunjukkan terdapat 7 (tujuh) jaringan alingan sungai utama.
+Delineation of the watershed boundaries, showing the presence of 7 (seven) main river channel networks.
 ![River Catchment Map](05_Bahodopi_River_Catchment_Map.jpeg)
 
 ## Ringkasa Teknis
-* **Lokasi Studi:** Kecamatan Bahodopi, Kabupaten Morowali, Sulawesi Tengah, Indonesia
-* **Perangkat Lunak:** QGIS
-* **Ruang Lingkup Analisis:**
-  * Pengambilan data awal dengan mengunduh data dari DEMNAS (https://tanahair.indonesia.go.id/).
-  * Pembuatan garis kontur dan elevasi menggunakan Raster > Extraction > Contour.
-  * Analisis kemiringan lereng menggunakan fitur Raster > Analysis > Slope.
-  * Pemodelan visual 3D menggunakan fitur View > New 3D Map View (Terrain berbasis layer DEM).
-  * Analysis hidrologi dan deliniasi DAS menggunakan koreksi cekungan Fill Sink, penentuan order (Strahler Stream Order) level 3 keatas, penentuan titik otlet: 4 bermuara ke pantai di Timur Laut dan 3 titik ke Barat Daya serta batas daerah tangkapan air (upslope Area) menggunakan toolbox SAGA.
+* **Study Location:** Bahodopi District, Morowali Regency, Central Sulawesi, Indonesia
+* **Software:** QGIS
+* **Scope of Analysis:**
+  * Initial data acquisition via download from DEMNAS (https://tanahair.indonesia.go.id/).
+  * Generation of contour lines and elevation data using the *Raster > Extraction > Contour* function.
+  * Slope analysis using the *Raster > Analysis > Slope* feature.
+  * 3D visual modeling using the *View > New 3D Map View* feature (terrain based on a DEM layer).
+  * Hydrological analysis and watershed delineation, including *Fill Sink* correction, determination of stream orders (Strahler Stream Order) of level 3 and above, identification of outlet points (4 discharging into the coast to the northeast and 3 to the southwest), and delineation of catchment areas (upslope areas) using the SAGA toolbox.
  
  ---
  > [!NOTE]
- > Proyek ini dibuat sebagai bahan latihan dan portofolio pembelajaran analisis spasial menggunakan QGIS.
+ > This project was created as a practice exercise and as a learning portfolio for spatial analysis using QGIS.
