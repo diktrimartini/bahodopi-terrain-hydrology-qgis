@@ -6,11 +6,11 @@ Proyek ini bertujuan untuk menganalisis kontur topografi, kemiringan lereng, per
 Gambaran garis-garis kontur dengan interval 50 meter untuk menggambarkan perbedaan ketinggian permukaan tanah beserta label angka ketinggian, serta kerapatan garis di daerah tersebut.
 ![Contour Map](01_Bahodopi_Contour_Map.jpeg)
 ### 2. Elevation Map
-![Elevatio Map](02_Bahodopi_Elevation_Map.jpeg)
 Klasifikasi ketinggian wilayah dari area pesisir hingga dataran tinggi yang digolongkan berdasarkan perbedaan warna. Untuk daerah dataran rendah hingga pesisir ditunjukkan dengan rwarna biru, sedangkan daerah tinggi berwarna orange hingga kecoklatan.
+![Elevatio Map](02_Bahodopi_Elevation_Map.jpeg)
 ### 3. Permodelan Medan 3D (3D Terran View)
 Gambaran tiga dimensi dari kondisi morfologi permukaan tanah.
-![3D View Map](04_Bahodopi_Slope_Map.jpeg)
+![3D View Map](03_Bahodopi_Slope_Map.jpeg)
 ### 4. Slope Map
 Analisis tingkat kecuraman lereng yang dibagi menjadi 5 klasifikasi yang menunjukkan sebagian besar area memiliki kemiringan lereng yang terjal. Area yang berwarna hijau menunjukkan area landai serta orange gelap sangat curam.
 ![Slope Map](04_Bahodopi_Slope_Map.jpeg)
