@@ -10,13 +10,13 @@ Klasifikasi ketinggian wilayah dari area pesisir hingga dataran tinggi yang digo
 ![Elevatio Map](02_Bahodopi_Elevation_Map.jpeg)
 ### 3. Permodelan Medan 3D (3D Terran View)
 Gambaran tiga dimensi dari kondisi morfologi permukaan tanah.
-![3D View Map](03_Bahodopi_Slope_Map.jpeg)
+![3D View Map](03_Bahodopi_3D_viw_Map.jpeg)
 ### 4. Slope Map
 Analisis tingkat kecuraman lereng yang dibagi menjadi 5 klasifikasi yang menunjukkan sebagian besar area memiliki kemiringan lereng yang terjal. Area yang berwarna hijau menunjukkan area landai serta orange gelap sangat curam.
 ![Slope Map](04_Bahodopi_Slope_Map.jpeg)
 ### 5. River Catchment Map
 Deliniasi batas daerah tangkapan air yang menunjukkan terdapat 7 (tujuh) jaringan alingan sungai utama.
-[River Catchment Map](05_Bahodopi_River_Catchment_Map.jpeg)
+![River Catchment Map](05_Bahodopi_River_Catchment_Map.jpeg)
 
 ## Ringkasa Teknis
 * **Lokasi Studi:** Kecamatan Bahodopi, Kabupaten Morowali, Sulawesi Tengah, Indonesia
