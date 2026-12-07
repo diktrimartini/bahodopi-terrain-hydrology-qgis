@@ -1,7 +1,7 @@
 # Bahodopi Terrain & Hydrology Analysisi (QGIS)
 This project involves analyzing topographic contours, slope gradients, 3D terrain modeling, and hydrology for the **Bahodopi District, Morowali Regency, Central Sulawesi**, using the mapping software **QGIS**.
 
-## Peta Hasil Analisis
+## Analysis Results Map
 ### 1. Contour Map
 A depiction of contour lines with 50-meter intervals to illustrate variations in ground elevation, including elevation labels and the density of the lines in the area.
 ![Contour Map](01_Bahodopi_Contour_Map.jpeg)
@@ -18,7 +18,7 @@ The analysis of slope steepness is divided into five classifications, which indi
 Delineation of the watershed boundaries, showing the presence of 7 (seven) main river channel networks.
 ![River Catchment Map](05_Bahodopi_River_Catchment_Map.jpeg)
 
-## Ringkasa Teknis
+## Technical Summary
 * **Study Location:** Bahodopi District, Morowali Regency, Central Sulawesi, Indonesia
 * **Software:** QGIS
 * **Scope of Analysis:**
