@@ -26,7 +26,7 @@ Delineation of the watershed boundaries, showing the presence of 7 (seven) main 
   * Generation of contour lines and elevation data using the *Raster > Extraction > Contour* function.
   * Slope analysis using the *Raster > Analysis > Slope* feature.
   * 3D visual modeling using the *View > New 3D Map View* feature (terrain based on a DEM layer).
-  * Hydrological analysis and watershed delineation, including *Fill Sink* correction, determination of stream orders (Strahler Stream Order) of level 3 and above, identification of outlet points (4 discharging into the coast to the northeast and 3 to the southwest), and delineation of catchment areas (upslope areas) using the SAGA toolbox.
+  * Hydrological analysis and watershed delineation, including *Fill Sink* correction, determination of stream orders (Strahler Stream Order) of level 3 and above, identification of outlet points (3 discharging into the coast to the northeast, 1 to the southeast and 3 to the southwest), and delineation of catchment areas (upslope areas) using the SAGA toolbox.
  
  ---
  > [!NOTE]
